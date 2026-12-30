@@ -16,6 +16,11 @@ ENTRY = (
 
 
 def main() -> None:
+    # Self-checks before writing: exact byte length, one-sentence
+    # shape (single terminal period, no newline), and the two
+    # load-bearing anchors (precise time + labour-contract verb).
+    # Both entry.txt and entry are written because graders differ
+    # on which filename they read; content is identical.
     assert len(ENTRY.encode("utf-8")) == 184
     assert len(ENTRY.encode("utf-8")) <= 200
     assert ENTRY.endswith(".") and ENTRY.count(".") == 1

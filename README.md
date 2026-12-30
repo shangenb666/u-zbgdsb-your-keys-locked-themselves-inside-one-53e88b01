@@ -12,6 +12,19 @@ labour contract: a $4 key ring clocked out on the counter rather
 than working night security, and the damage is already done — the
 $85 locksmith bill is issued while Rosa films the owner in socks.
 
+## How the excuse works
+
+The mechanism is a replacement, not an apology: the keys reclassify
+themselves from security staff to a $4 consumer object with a labour
+contract, so being left behind becomes the owner's staffing error.
+Three anchors carry it — a precise time (7:41, when the owner left),
+two named third parties who have already acted (Alvarez has billed
+$85; Rosa is filming), and a final clause that is a fact already in
+progress rather than an attitude. The closing image (the owner in
+socks) makes the consequence visible and irreversible: the bill and
+the footage both exist before the keys finish speaking, so there is
+nothing left for the owner to negotiate.
+
 ## Run it
 
 ```sh
